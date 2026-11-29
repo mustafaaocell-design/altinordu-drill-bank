@@ -1,0 +1,1193 @@
+[
+  {
+    "id": "new-1",
+    "name": "Hedef koridor servisi",
+    "category": "Servis / Karşılama",
+    "description": "Karşı sahada güvenli hedef bölgeleri belirleyin. Oyuncu kontrollü servisle seçilen bölgeyi hedefler.",
+    "details": {
+      "Amaç": "Servis yönü kontrolü",
+      "Ekipman": "Top, file, yer işaretleri"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-2",
+    "name": "Üç temas bağlantısı",
+    "category": "Takım oyunu",
+    "description": "Küçük gruplar karşılıklı oynar. İlk temas hedefe, ikinci temas hücum hazırlığına, üçüncü temas kontrollü karşı alana yönelir.",
+    "details": {
+      "Amaç": "İletişim ve geçiş",
+      "Ekipman": "Top, file"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-3",
+    "name": "İki kişilik alan oyunu",
+    "category": "Takım oyunu",
+    "description": "İki oyunculu gruplar küçük sahada karşılıklı oyun kurar. Topa kimin gideceği sesli bildirilir.",
+    "details": {
+      "Amaç": "Alan paylaşımı",
+      "Ekipman": "Top, file"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-4",
+    "name": "Pasör hedef değişimi",
+    "category": "Pas / Manşet",
+    "description": "Pasör gelen kontrollü topları sırayla iki farklı hedefe yönlendirir. Hedef değişimi önceden bildirilir.",
+    "details": {
+      "Amaç": "Pas yönü kontrolü",
+      "Ekipman": "Top, yer işaretleri"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-5",
+    "name": "Karşılama ve pas bağlantısı",
+    "category": "Servis / Karşılama",
+    "description": "Kontrollü servis karşılanır ve pasör topu belirlenen hedefe gönderir. Oyuncular rollerini değiştirir.",
+    "details": {
+      "Amaç": "İlk iki temasın uyumu",
+      "Ekipman": "Top, file"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-6",
+    "name": "Kontrollü hücum yönü",
+    "category": "Hücum",
+    "description": "Pasörün hazırladığı top kontrollü biçimde boş hedef bölgesine yönlendirilir. Antrenör temas kalitesini gözlemler.",
+    "details": {
+      "Amaç": "Hedef seçimi",
+      "Ekipman": "Top, file"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-7",
+    "name": "Savunma iletişimi",
+    "category": "Savunma",
+    "description": "İki savunmacı aralarına yönlendirilen yavaş toplarda iletişim kurarak topu pas hedefine gönderir.",
+    "details": {
+      "Amaç": "Sorumluluk paylaşımı",
+      "Ekipman": "Top"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-8",
+    "name": "Blok konum okuma",
+    "category": "Blok",
+    "description": "File önünde oyuncu karşıdaki pas yönünü izleyip uygun blok konumuna kontrollü adımlarla yerleşir.",
+    "details": {
+      "Amaç": "Hücum yönünü gözlemleme",
+      "Ekipman": "File, top"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-9",
+    "name": "Mini voleybol iş birliği",
+    "category": "Mini voleybol",
+    "description": "Yaşa uygun file ve saha ile küçük gruplar topu kontrollü şekilde karşılıklı geçirir.",
+    "details": {
+      "Amaç": "Oyun okuma",
+      "Ekipman": "Hafif top, file"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-10",
+    "name": "Toplu dinamik hazırlık",
+    "category": "Isınma",
+    "description": "Antrenör eşliğinde rahat tempolu yer değiştirme ve kontrollü karşılıklı paslarla hazırlık yapılır.",
+    "details": {
+      "Amaç": "Antrenmana hazırlık",
+      "Ekipman": "Top"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "bvd-set-follow",
+    "name": "Üçgen pas ve yer değişimi",
+    "category": "Pas / Manşet",
+    "description": "Üçgen kuran grup topu komşu noktaya parmak pasla aktarır. Pas veren oyuncu boşalan istasyona geçer; grup her turda yön değiştirebilir.",
+    "source": "Best Volleyball Drills · özgün uyarlama",
+    "sourceUrl": "https://bestvolleyballdrills.com/set-follow/",
+    "time": null,
+    "level": null,
+    "details": {
+      "İlham alınan çalışma": "Set & Follow",
+      "Amaç": "Pas doğruluğu ve konum alma",
+      "Önerilen oyuncu sayısı": "3",
+      "Ekipman": "Top, 3 yer işareti",
+      "Antrenör notu": "Önce top kontrolü, sonra hareket eklenir.",
+      "İçerik türü": "Özgün uygulama önerisi; kaynak çalışmanın birebir aktarımı değildir."
+    },
+    "fields": [
+      {
+        "name": "Üçgen düzen",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "blue",
+            "x": 90,
+            "y": 220,
+            "label": "1"
+          },
+          {
+            "type": "blue",
+            "x": 175,
+            "y": 75,
+            "label": "2"
+          },
+          {
+            "type": "blue",
+            "x": 250,
+            "y": 220,
+            "label": "3"
+          },
+          {
+            "type": "pass",
+            "x": 90,
+            "y": 220,
+            "x2": 175,
+            "y2": 75,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "pass",
+            "x": 175,
+            "y": 75,
+            "x2": 250,
+            "y2": 220,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "pass",
+            "x": 250,
+            "y": 220,
+            "x2": 90,
+            "y2": 220,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bvd-toss-and-catch-drill",
+    "name": "Eşli pas hazırlığı",
+    "category": "Pas / Manşet",
+    "description": "Eşlerden biri yumuşak bir top gönderir. Diğeri dengeli biçimde karşılayıp yakalar; hazır olduğunda kontrollü parmak pasa geçer.",
+    "source": "Best Volleyball Drills · özgün uyarlama",
+    "sourceUrl": "https://bestvolleyballdrills.com/toss-and-catch-drill/",
+    "time": null,
+    "level": null,
+    "details": {
+      "İlham alınan çalışma": "Toss and Catch Drill",
+      "Amaç": "Topun altına yerleşme",
+      "Önerilen oyuncu sayısı": "2",
+      "Ekipman": "Top",
+      "Antrenör notu": "Rahat mesafede ve kontrollü tempoda çalışılır.",
+      "İçerik türü": "Özgün uygulama önerisi; kaynak çalışmanın birebir aktarımı değildir."
+    },
+    "fields": [
+      {
+        "name": "Eşli yerleşim",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "blue",
+            "x": 95,
+            "y": 170,
+            "label": "1"
+          },
+          {
+            "type": "blue",
+            "x": 235,
+            "y": 170,
+            "label": "2"
+          },
+          {
+            "type": "pass",
+            "x": 95,
+            "y": 170,
+            "x2": 235,
+            "y2": 170,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bvd-net-save",
+    "name": "Fileden dönen topu kontrol",
+    "category": "Savunma",
+    "description": "Antrenör file yakınındaki güvenli bir alana kontrollü top gönderir. Oyuncu topun yönüne göre yerleşir ve belirlenen hedefe pas verir.",
+    "source": "Best Volleyball Drills · özgün uyarlama",
+    "sourceUrl": "https://bestvolleyballdrills.com/net-save/",
+    "time": null,
+    "level": null,
+    "details": {
+      "İlham alınan çalışma": "Net Save",
+      "Amaç": "Beklenmedik top yönüne uyum",
+      "Önerilen oyuncu sayısı": "2–4",
+      "Ekipman": "Top, file",
+      "Antrenör notu": "Fileye temas ve çarpışmayı önlemek için tek oyuncu çalışır.",
+      "İçerik türü": "Özgün uygulama önerisi; kaynak çalışmanın birebir aktarımı değildir."
+    },
+    "fields": [
+      {
+        "name": "Topu kurtarma",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "coach",
+            "x": 265,
+            "y": 80,
+            "label": ""
+          },
+          {
+            "type": "blue",
+            "x": 180,
+            "y": 190,
+            "label": "1"
+          },
+          {
+            "type": "target",
+            "x": 255,
+            "y": 250,
+            "label": ""
+          },
+          {
+            "type": "pass",
+            "x": 265,
+            "y": 80,
+            "x2": 180,
+            "y2": 190,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "pass",
+            "x": 180,
+            "y": 190,
+            "x2": 255,
+            "y2": 250,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bvd-w-drill",
+    "name": "W yönlü manşet istasyonları",
+    "category": "Savunma",
+    "description": "Oyuncu işaretli noktalar arasında kontrollü yer değiştirir. Her noktada kolay beslenen topu hedefe yöneltip bir sonraki noktaya geçer.",
+    "source": "Best Volleyball Drills · özgün uyarlama",
+    "sourceUrl": "https://bestvolleyballdrills.com/w-drill/",
+    "time": null,
+    "level": null,
+    "details": {
+      "İlham alınan çalışma": "W Drill",
+      "Amaç": "Ayak çalışması ve manşet kontrolü",
+      "Önerilen oyuncu sayısı": "1–4",
+      "Ekipman": "Top, yer işaretleri",
+      "Antrenör notu": "Hız yerine dengeli duruş; her oyuncuya yeterli dinlenme.",
+      "İçerik türü": "Özgün uygulama önerisi; kaynak çalışmanın birebir aktarımı değildir."
+    },
+    "fields": [
+      {
+        "name": "W rotası",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "blue",
+            "x": 65,
+            "y": 80,
+            "label": "1"
+          },
+          {
+            "type": "coach",
+            "x": 270,
+            "y": 170,
+            "label": ""
+          },
+          {
+            "type": "cone",
+            "x": 65,
+            "y": 80,
+            "label": ""
+          },
+          {
+            "type": "cone",
+            "x": 190,
+            "y": 120,
+            "label": ""
+          },
+          {
+            "type": "cone",
+            "x": 65,
+            "y": 170,
+            "label": ""
+          },
+          {
+            "type": "cone",
+            "x": 190,
+            "y": 220,
+            "label": ""
+          },
+          {
+            "type": "cone",
+            "x": 65,
+            "y": 260,
+            "label": ""
+          },
+          {
+            "type": "arrow",
+            "x": 65,
+            "y": 80,
+            "x2": 190,
+            "y2": 120,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "arrow",
+            "x": 190,
+            "y": 120,
+            "x2": 65,
+            "y2": 170,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "arrow",
+            "x": 65,
+            "y": 170,
+            "x2": 190,
+            "y2": 220,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "arrow",
+            "x": 190,
+            "y": 220,
+            "x2": 65,
+            "y2": 260,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bvd-attack-drill",
+    "name": "Hücum zamanlaması ve hedef",
+    "category": "Hücum",
+    "description": "Antrenör uygun yükseklikte top besler. Hücumcu kontrollü yaklaşmayla topu boş hedefe yöneltir. Savunmacılar sırayla hedefe pas göndermeyi dener.",
+    "source": "Best Volleyball Drills · özgün uyarlama",
+    "sourceUrl": "https://bestvolleyballdrills.com/attack-drill/",
+    "time": null,
+    "level": null,
+    "details": {
+      "İlham alınan çalışma": "Attack Drill",
+      "Amaç": "Hücum zamanlaması",
+      "Önerilen oyuncu sayısı": "4–6",
+      "Ekipman": "Top, file, hedef işareti",
+      "Antrenör notu": "Seviyeye uygun tempo; iniş alanı boş tutulur.",
+      "İçerik türü": "Özgün uygulama önerisi; kaynak çalışmanın birebir aktarımı değildir."
+    },
+    "fields": [
+      {
+        "name": "Hücum hazırlığı",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "blue",
+            "x": 150,
+            "y": 240,
+            "label": "1"
+          },
+          {
+            "type": "coach",
+            "x": 260,
+            "y": 150,
+            "label": ""
+          },
+          {
+            "type": "target",
+            "x": 470,
+            "y": 85,
+            "label": ""
+          },
+          {
+            "type": "red",
+            "x": 490,
+            "y": 170,
+            "label": "1"
+          },
+          {
+            "type": "red",
+            "x": 490,
+            "y": 250,
+            "label": "2"
+          },
+          {
+            "type": "arrow",
+            "x": 150,
+            "y": 240,
+            "x2": 245,
+            "y2": 180,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "pass",
+            "x": 260,
+            "y": 150,
+            "x2": 470,
+            "y2": 85,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bvd-4-man",
+    "name": "Dört savunmacıyla alan paylaşımı",
+    "category": "Savunma",
+    "description": "Dört savunmacı kendilerine ayrılan alanları korur. Antrenör farklı alanlara yumuşak top yollar; karşılayan oyuncu pasöre yöneltir.",
+    "source": "Best Volleyball Drills · özgün uyarlama",
+    "sourceUrl": "https://bestvolleyballdrills.com/4-man/",
+    "time": null,
+    "level": null,
+    "details": {
+      "İlham alınan çalışma": "4-Man",
+      "Amaç": "Alan sorumluluğu ve iletişim",
+      "Önerilen oyuncu sayısı": "5 + antrenör",
+      "Ekipman": "Top, file",
+      "Antrenör notu": "Topa giden oyuncu sesli bildirim yapar.",
+      "İçerik türü": "Özgün uygulama önerisi; kaynak çalışmanın birebir aktarımı değildir."
+    },
+    "fields": [
+      {
+        "name": "Savunma alanları",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 85,
+            "label": "1"
+          },
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 255,
+            "label": "2"
+          },
+          {
+            "type": "blue",
+            "x": 160,
+            "y": 170,
+            "label": "3"
+          },
+          {
+            "type": "blue",
+            "x": 235,
+            "y": 245,
+            "label": "4"
+          },
+          {
+            "type": "blue",
+            "x": 255,
+            "y": 100,
+            "label": "P"
+          },
+          {
+            "type": "coach",
+            "x": 350,
+            "y": 170,
+            "label": ""
+          },
+          {
+            "type": "pass",
+            "x": 350,
+            "y": 170,
+            "x2": 160,
+            "y2": 170,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "pass",
+            "x": 160,
+            "y": 170,
+            "x2": 255,
+            "y2": 100,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bvd-3-man-weave",
+    "name": "Üçlü hareketli top kontrolü",
+    "category": "Pas / Manşet",
+    "description": "Üç oyuncu yan yana başlar ve kontrollü paslarla birlikte ileriye ilerler. Pas sonrası oyuncular geniş aralıklarla konum değiştirir.",
+    "source": "Best Volleyball Drills · özgün uyarlama",
+    "sourceUrl": "https://bestvolleyballdrills.com/3-man-weave/",
+    "time": null,
+    "level": null,
+    "details": {
+      "İlham alınan çalışma": "3-Man Weave",
+      "Amaç": "Hareket halinde iletişim ve top kontrolü",
+      "Önerilen oyuncu sayısı": "3",
+      "Ekipman": "Top",
+      "Antrenör notu": "Oyuncuların yolları çakışmayacak şekilde yavaş başlanır.",
+      "İçerik türü": "Özgün uygulama önerisi; kaynak çalışmanın birebir aktarımı değildir."
+    },
+    "fields": [
+      {
+        "name": "Başlangıç",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "blue",
+            "x": 65,
+            "y": 80,
+            "label": "1"
+          },
+          {
+            "type": "blue",
+            "x": 65,
+            "y": 170,
+            "label": "2"
+          },
+          {
+            "type": "blue",
+            "x": 65,
+            "y": 260,
+            "label": "3"
+          },
+          {
+            "type": "pass",
+            "x": 65,
+            "y": 170,
+            "x2": 65,
+            "y2": 80,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          }
+        ]
+      },
+      {
+        "name": "İlerleme",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "blue",
+            "x": 170,
+            "y": 80,
+            "label": "2"
+          },
+          {
+            "type": "blue",
+            "x": 170,
+            "y": 170,
+            "label": "3"
+          },
+          {
+            "type": "blue",
+            "x": 170,
+            "y": 260,
+            "label": "1"
+          },
+          {
+            "type": "pass",
+            "x": 170,
+            "y": 80,
+            "x2": 240,
+            "y2": 170,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "pass",
+            "x": 170,
+            "y": 170,
+            "x2": 240,
+            "y2": 260,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bvd-1st-kill-game",
+    "name": "İlk hücum bağlantısı oyunu",
+    "category": "Takım oyunu",
+    "description": "Kontrollü başlangıç topundan sonra takım üç temasla hücum kurar. İlk hücumla kazanılan ralliye ek puan verilir; diğer ralliler normal puanlanır.",
+    "source": "Best Volleyball Drills · özgün uyarlama",
+    "sourceUrl": "https://bestvolleyballdrills.com/1st-kill-game/",
+    "time": null,
+    "level": null,
+    "details": {
+      "İlham alınan çalışma": "1st Kill Game",
+      "Amaç": "Karşılama, pas ve hücum bağlantısı",
+      "Önerilen oyuncu sayısı": "12",
+      "Ekipman": "Top, file",
+      "Antrenör notu": "Puanlamayı takım seviyesine göre ayarla.",
+      "İçerik türü": "Özgün uygulama önerisi; kaynak çalışmanın birebir aktarımı değildir."
+    },
+    "fields": [
+      {
+        "name": "Başlangıç dizilişi",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 85,
+            "label": "1"
+          },
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 170,
+            "label": "2"
+          },
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 255,
+            "label": "3"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 85,
+            "label": "4"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 170,
+            "label": "5"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 255,
+            "label": "6"
+          },
+          {
+            "type": "red",
+            "x": 515,
+            "y": 85,
+            "label": "1"
+          },
+          {
+            "type": "red",
+            "x": 515,
+            "y": 170,
+            "label": "2"
+          },
+          {
+            "type": "red",
+            "x": 515,
+            "y": 255,
+            "label": "3"
+          },
+          {
+            "type": "red",
+            "x": 355,
+            "y": 85,
+            "label": "4"
+          },
+          {
+            "type": "red",
+            "x": 355,
+            "y": 170,
+            "label": "5"
+          },
+          {
+            "type": "red",
+            "x": 355,
+            "y": 255,
+            "label": "6"
+          }
+        ]
+      },
+      {
+        "name": "İlk hücum",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 85,
+            "label": "1"
+          },
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 170,
+            "label": "2"
+          },
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 255,
+            "label": "3"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 85,
+            "label": "4"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 170,
+            "label": "5"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 255,
+            "label": "6"
+          },
+          {
+            "type": "red",
+            "x": 515,
+            "y": 85,
+            "label": "1"
+          },
+          {
+            "type": "red",
+            "x": 515,
+            "y": 170,
+            "label": "2"
+          },
+          {
+            "type": "red",
+            "x": 515,
+            "y": 255,
+            "label": "3"
+          },
+          {
+            "type": "red",
+            "x": 355,
+            "y": 85,
+            "label": "4"
+          },
+          {
+            "type": "red",
+            "x": 355,
+            "y": 170,
+            "label": "5"
+          },
+          {
+            "type": "red",
+            "x": 355,
+            "y": 255,
+            "label": "6"
+          },
+          {
+            "type": "pass",
+            "x": 85,
+            "y": 170,
+            "x2": 245,
+            "y2": 170,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "pass",
+            "x": 245,
+            "y": 170,
+            "x2": 245,
+            "y2": 85,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "pass",
+            "x": 245,
+            "y": 85,
+            "x2": 515,
+            "y2": 255,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bvd-10812-2",
+    "name": "Altıya altı savunma geçişi",
+    "category": "Takım oyunu",
+    "description": "Antrenör kontrollü başlangıç topu verir. İki takım normal ralli oynarken savunmadan hücuma geçen takımın düzenli yerleşimi gözlemlenir.",
+    "source": "Best Volleyball Drills · özgün uyarlama",
+    "sourceUrl": "https://bestvolleyballdrills.com/10812-2/",
+    "time": null,
+    "level": null,
+    "details": {
+      "İlham alınan çalışma": "6 on 6 Drill",
+      "Amaç": "Savunma sonrası yeniden organizasyon",
+      "Önerilen oyuncu sayısı": "12",
+      "Ekipman": "Top, file",
+      "Antrenör notu": "Ralli aralarında alan sorumluluklarını konuş.",
+      "İçerik türü": "Özgün uygulama önerisi; kaynak çalışmanın birebir aktarımı değildir."
+    },
+    "fields": [
+      {
+        "name": "Temel yerleşim",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 85,
+            "label": "1"
+          },
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 170,
+            "label": "2"
+          },
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 255,
+            "label": "3"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 85,
+            "label": "4"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 170,
+            "label": "5"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 255,
+            "label": "6"
+          },
+          {
+            "type": "red",
+            "x": 515,
+            "y": 85,
+            "label": "1"
+          },
+          {
+            "type": "red",
+            "x": 515,
+            "y": 170,
+            "label": "2"
+          },
+          {
+            "type": "red",
+            "x": 515,
+            "y": 255,
+            "label": "3"
+          },
+          {
+            "type": "red",
+            "x": 355,
+            "y": 85,
+            "label": "4"
+          },
+          {
+            "type": "red",
+            "x": 355,
+            "y": 170,
+            "label": "5"
+          },
+          {
+            "type": "red",
+            "x": 355,
+            "y": 255,
+            "label": "6"
+          },
+          {
+            "type": "coach",
+            "x": 300,
+            "y": 325,
+            "label": ""
+          }
+        ]
+      },
+      {
+        "name": "Geçiş",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 85,
+            "label": "1"
+          },
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 170,
+            "label": "2"
+          },
+          {
+            "type": "blue",
+            "x": 85,
+            "y": 255,
+            "label": "3"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 85,
+            "label": "4"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 170,
+            "label": "5"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 255,
+            "label": "6"
+          },
+          {
+            "type": "red",
+            "x": 515,
+            "y": 85,
+            "label": "1"
+          },
+          {
+            "type": "red",
+            "x": 515,
+            "y": 170,
+            "label": "2"
+          },
+          {
+            "type": "red",
+            "x": 515,
+            "y": 255,
+            "label": "3"
+          },
+          {
+            "type": "red",
+            "x": 355,
+            "y": 85,
+            "label": "4"
+          },
+          {
+            "type": "red",
+            "x": 355,
+            "y": 170,
+            "label": "5"
+          },
+          {
+            "type": "red",
+            "x": 355,
+            "y": 255,
+            "label": "6"
+          },
+          {
+            "type": "pass",
+            "x": 355,
+            "y": 170,
+            "x2": 515,
+            "y2": 170,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "pass",
+            "x": 515,
+            "y": 170,
+            "x2": 355,
+            "y2": 85,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "pass",
+            "x": 355,
+            "y": 85,
+            "x2": 85,
+            "y2": 255,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bvd-10-hits",
+    "name": "Hücum sırası ve kalite hedefi",
+    "category": "Hücum",
+    "description": "Karşılayıcı, pasör ve hücumcu bağlantısı kurulur. Grup kontrollü hücumların hedef bölgeye ulaşmasını sayar; roller düzenli değişir.",
+    "source": "Best Volleyball Drills · özgün uyarlama",
+    "sourceUrl": "https://bestvolleyballdrills.com/10-hits/",
+    "time": null,
+    "level": null,
+    "details": {
+      "İlham alınan çalışma": "10 Hits",
+      "Amaç": "Üç temas ve hücum doğruluğu",
+      "Önerilen oyuncu sayısı": "4–8",
+      "Ekipman": "Top, file, hedef",
+      "Antrenör notu": "Tekrar sayısı yerine hareket kalitesi ve dinlenme öncelikli.",
+      "İçerik türü": "Özgün uygulama önerisi; kaynak çalışmanın birebir aktarımı değildir."
+    },
+    "fields": [
+      {
+        "name": "Üç temas",
+        "type": "full",
+        "vertical": false,
+        "objects": [
+          {
+            "type": "blue",
+            "x": 80,
+            "y": 170,
+            "label": "1"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 170,
+            "label": "P"
+          },
+          {
+            "type": "blue",
+            "x": 245,
+            "y": 75,
+            "label": "4"
+          },
+          {
+            "type": "target",
+            "x": 480,
+            "y": 230,
+            "label": ""
+          },
+          {
+            "type": "pass",
+            "x": 80,
+            "y": 170,
+            "x2": 245,
+            "y2": 170,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "pass",
+            "x": 245,
+            "y": 170,
+            "x2": 245,
+            "y2": 75,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          },
+          {
+            "type": "pass",
+            "x": 245,
+            "y": 75,
+            "x2": 480,
+            "y2": 230,
+            "color": "#143f91",
+            "width": 3,
+            "end": "arrow"
+          }
+        ]
+      }
+    ]
+  }
+]
