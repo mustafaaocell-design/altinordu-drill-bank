@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Altınordu Drill Bank</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #101827;
+  --card: #202d42;
+  --text: #ffffff;
+}
+body.light {
+  color-scheme: light;
+  --bg: #f1f5f9;
+  --card: #ffffff;
+  --text: #101827;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+header {
+  background: #14243e;
+  color: white;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+h1 { font-size: 23px; margin: 0; }
+button {
+  border: 0;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+}
+button.active {
+  background: #c62839;
+  color: white;
+}
+input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #64748b;
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--text);
+  font-size: 16px;
+}
+#categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
+}
+#drills {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(260px, 1fr));
+  gap: 15px;
+}
+.card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 18px;
+}
+.card h3 { margin: 12px 0; }
+.card p { line-height: 1.5; }
+.court {
+  width: 100%;
+  height: 120px;
+  background: #268d83;
+  border-radius: 10px;
+}
+.stats {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.stats div {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  flex: 1;
+}
+nav {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>🏐 ALTINORDU</h1>
+    <small>VOLLEY DRILL BANK</small>
+  </div>
+  <button onclick="toggleTheme()">☀ / ☾</button>
+</header>
+
+<main>
+  <h2>Drill Kütüphanesi</h2>
+  <p>Keşfet. Planla. Geliştir.</p>
+
+  <div class="stats">
+    <div>Toplam drill<br><h2 id="total"></h2></div>
+    <div>Favoriler<br><h2 id="favCount"></h2></div>
+  </div>
+
+  <nav>
+    <button onclick="showFavorites(false)">
+      Tüm Drill'ler
+    </button>
+    <button onclick="showFavorites(true)">
+      ♥ Favoriler
+    </button>
+  </nav>
+
+  <input id="search"
+    placeholder="Egzersiz ara..."
+    oninput="render()">
+
+  <div id="categories"></div>
+  <div id="drills"></div>
+</main>
+
+<script>
+const drills = [
+  {
+    id: 1,
+    name: "Duvara manşet",
+    category: "Manşet",
+    time: 10,
+    level: "Başlangıç",
+    description: "Duvara kontrollü manşet pasları."
+  },
+  {
+    id: 2,
+    name: "İkili parmak pas",
+    category: "Parmak pas",
+    time: 10,
+    level: "Başlangıç",
+    description: "İki oyuncu karşılıklı pas çalışır."
+  },
+  {
+    id: 3,
+    name: "Hedefe servis",
+    category: "Servis",
+    time: 15,
+    level: "Orta",
+    description: "Belirlenen alanlara servis atılır."
+  },
+  {
+    id: 4,
+    name: "Smaç yaklaşma çalışması",
+    category: "Smaç",
+    time: 15,
+    level: "Orta",
+    description: "Smaç adımlaması ve koordinasyon."
+  },
+  {
+    id: 5,
+    name: "Blok ayak çalışması",
+    category: "Blok",
+    time: 10,
+    level: "Başlangıç",
+    description: "File boyunca kontrollü blok adımları."
+  },
+  {
+    id: 6,
+    name: "Alan savunması",
+    category: "Savunma",
+    time: 20,
+    level: "Orta",
+    description: "Saha paylaşımı ve savunma iletişimi."
+  }
+];
+
+let category = "Tümü";
+let onlyFavorites = false;
+let favorites = JSON.parse(
+  localStorage.getItem("favorites") || "[]"
+);
+
+const categories = [
+  "Tümü", ...new Set(drills.map(d => d.category))
+];
+
+function toggleTheme() {
+  document.body.classList.toggle("light");
+  localStorage.setItem("theme",
+    document.body.classList.contains("light")
+      ? "light" : "dark"
+  );
+}
+
+if (localStorage.getItem("theme") === "light") {
+  document.body.classList.add("light");
+}
+
+function selectCategory(value) {
+  category = value;
+  render();
+}
+
+function showFavorites(value) {
+  onlyFavorites = value;
+  category = "Tümü";
+  render();
+}
+
+function toggleFavorite(id) {
+  favorites = favorites.includes(id)
+    ? favorites.filter(x => x !== id)
+    : [...favorites, id];
+
+  localStorage.setItem(
+    "favorites", JSON.stringify(favorites)
+  );
+  render();
+}
+
+function render() {
+  const query = document.getElementById("search")
+    .value.toLocaleLowerCase("tr");
+
+  document.getElementById("total").textContent =
+    drills.length;
+
+  document.getElementById("favCount").textContent =
+    favorites.length;
+
+  document.getElementById("categories").innerHTML =
+    categories.map(c => `
+      <button
+        class="${category === c ? "active" : ""}"
+        onclick="selectCategory('${c}')">
+        ${c}
+      </button>
+    `).join("");
+
+  const filtered = drills.filter(d =>
+    (category === "Tümü" || d.category === category)
+    && d.name.toLocaleLowerCase("tr").includes(query)
+    && (!onlyFavorites || favorites.includes(d.id))
+  );
+
+  document.getElementById("drills").innerHTML =
+    filtered.map(d => `
+      <article class="card">
+        <svg class="court" viewBox="0 0 180 100">
+          <rect x="10" y="10" width="160" height="80"
+            fill="#cf9564" stroke="white" stroke-width="2"/>
+          <path d="M90 10V90 M63 10V90 M117 10V90"
+            stroke="white" stroke-width="2"/>
+        </svg>
+        <h3>${d.name}</h3>
+        <small>${d.category} · ${d.time} dk · ${d.level}</small>
+        <p>${d.description}</p>
+        <button onclick="toggleFavorite(${d.id})">
+          ${favorites.includes(d.id)
+            ? "♥ Favorilerden çıkar"
+            : "♡ Favorilere ekle"}
+        </button>
+      </article>
+    `).join("") || "<p>Egzersiz bulunamadı.</p>";
+}
+
+render();
+</script>
+</body>
+</html>
