@@ -1,0 +1,132 @@
+[
+  {
+    "id": "new-1",
+    "name": "Hedef koridor servisi",
+    "category": "Servis / Karşılama",
+    "description": "Karşı sahada güvenli hedef bölgeleri belirleyin. Oyuncu kontrollü servisle seçilen bölgeyi hedefler.",
+    "details": {
+      "Amaç": "Servis yönü kontrolü",
+      "Ekipman": "Top, file, yer işaretleri"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-2",
+    "name": "Üç temas bağlantısı",
+    "category": "Takım oyunu",
+    "description": "Küçük gruplar karşılıklı oynar. İlk temas hedefe, ikinci temas hücum hazırlığına, üçüncü temas kontrollü karşı alana yönelir.",
+    "details": {
+      "Amaç": "İletişim ve geçiş",
+      "Ekipman": "Top, file"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-3",
+    "name": "İki kişilik alan oyunu",
+    "category": "Takım oyunu",
+    "description": "İki oyunculu gruplar küçük sahada karşılıklı oyun kurar. Topa kimin gideceği sesli bildirilir.",
+    "details": {
+      "Amaç": "Alan paylaşımı",
+      "Ekipman": "Top, file"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-4",
+    "name": "Pasör hedef değişimi",
+    "category": "Pas / Manşet",
+    "description": "Pasör gelen kontrollü topları sırayla iki farklı hedefe yönlendirir. Hedef değişimi önceden bildirilir.",
+    "details": {
+      "Amaç": "Pas yönü kontrolü",
+      "Ekipman": "Top, yer işaretleri"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-5",
+    "name": "Karşılama ve pas bağlantısı",
+    "category": "Servis / Karşılama",
+    "description": "Kontrollü servis karşılanır ve pasör topu belirlenen hedefe gönderir. Oyuncular rollerini değiştirir.",
+    "details": {
+      "Amaç": "İlk iki temasın uyumu",
+      "Ekipman": "Top, file"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-6",
+    "name": "Kontrollü hücum yönü",
+    "category": "Hücum",
+    "description": "Pasörün hazırladığı top kontrollü biçimde boş hedef bölgesine yönlendirilir. Antrenör temas kalitesini gözlemler.",
+    "details": {
+      "Amaç": "Hedef seçimi",
+      "Ekipman": "Top, file"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-7",
+    "name": "Savunma iletişimi",
+    "category": "Savunma",
+    "description": "İki savunmacı aralarına yönlendirilen yavaş toplarda iletişim kurarak topu pas hedefine gönderir.",
+    "details": {
+      "Amaç": "Sorumluluk paylaşımı",
+      "Ekipman": "Top"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-8",
+    "name": "Blok konum okuma",
+    "category": "Blok",
+    "description": "File önünde oyuncu karşıdaki pas yönünü izleyip uygun blok konumuna kontrollü adımlarla yerleşir.",
+    "details": {
+      "Amaç": "Hücum yönünü gözlemleme",
+      "Ekipman": "File, top"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-9",
+    "name": "Mini voleybol iş birliği",
+    "category": "Mini voleybol",
+    "description": "Yaşa uygun file ve saha ile küçük gruplar topu kontrollü şekilde karşılıklı geçirir.",
+    "details": {
+      "Amaç": "Oyun okuma",
+      "Ekipman": "Hafif top, file"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  },
+  {
+    "id": "new-10",
+    "name": "Toplu dinamik hazırlık",
+    "category": "Isınma",
+    "description": "Antrenör eşliğinde rahat tempolu yer değiştirme ve kontrollü karşılıklı paslarla hazırlık yapılır.",
+    "details": {
+      "Amaç": "Antrenmana hazırlık",
+      "Ekipman": "Top"
+    },
+    "source": "Özgün örnek · oyun temelli yaklaşım",
+    "time": null,
+    "level": null
+  }
+]
